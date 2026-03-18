@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom Salon & Spa</title>
+  <meta name="description" content="Bloom Salon & Spa — Professional hair, nails, and beauty services in your neighborhood." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Bloom <span>Salon</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-book-btn">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tagline">Welcome to Bloom Salon & Spa</p>
+      <h1>Look Good,<br>Feel Amazing</h1>
+      <p class="hero-desc">Professional hair, nails, and beauty treatments in a warm, relaxing atmosphere. We're here for you.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Book an Appointment</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="Inside Bloom Salon" />
+      </div>
+      <div class="about-text">
+        <p class="section-label">About Us</p>
+        <h2>A Salon That Feels Like Home</h2>
+        <p>Bloom Salon & Spa has been serving our community since 2015. We're a team of passionate beauty professionals who genuinely care about making you feel your best.</p>
+        <p>Whether it's a quick trim or a full makeover, we take the time to listen and deliver results you'll love.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check"></i> Certified & experienced stylists</li>
+          <li><i class="fas fa-check"></i> Premium, safe products</li>
+          <li><i class="fas fa-check"></i> Clean & comfortable space</li>
+          <li><i class="fas fa-check"></i> Friendly, welcoming team</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What We Offer</p>
+        <h2>Our Services</h2>
+        <p class="section-desc">Affordable beauty services for everyone</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3>Hair Services</h3>
+          <p>Haircuts, styling, coloring, and treatments by expert stylists.</p>
+          <ul class="service-list">
+            <li><span>Women's Cut & Style</span><span>$45+</span></li>
+            <li><span>Men's Haircut</span><span>$25+</span></li>
+            <li><span>Color & Highlights</span><span>$80+</span></li>
+            <li><span>Blowout</span><span>$35+</span></li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-spa"></i>
+          </div>
+          <h3>Spa Treatments</h3>
+          <p>Relaxing facials, massages, and body treatments to refresh you.</p>
+          <ul class="service-list">
+            <li><span>Classic Facial</span><span>$65+</span></li>
+            <li><span>Swedish Massage</span><span>$75+</span></li>
+            <li><span>Back Treatment</span><span>$55+</span></li>
+            <li><span>Eyebrow Wax</span><span>$18+</span></li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-hand-sparkles"></i>
+          </div>
+          <h3>Nails</h3>
+          <p>Manicures, pedicures, and nail art done with care and precision.</p>
+          <ul class="service-list">
+            <li><span>Classic Manicure</span><span>$30+</span></li>
+            <li><span>Gel Manicure</span><span>$45+</span></li>
+            <li><span>Classic Pedicure</span><span>$40+</span></li>
+            <li><span>Nail Art</span><span>$15+</span></li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-magic"></i>
+          </div>
+          <h3>Makeup</h3>
+          <p>Professional makeup application for any event or occasion.</p>
+          <ul class="service-list">
+            <li><span>Natural Look</span><span>$55+</span></li>
+            <li><span>Full Glam</span><span>$85+</span></li>
+            <li><span>Bridal Makeup</span><span>$120+</span></li>
+            <li><span>Lash Application</span><span>$20+</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Why Bloom?</p>
+        <h2>The Bloom Difference</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-star"></i></div>
+          <h4>5-Star Rated</h4>
+          <p>Over 400 happy clients have rated us 5 stars on Google.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-leaf"></i></div>
+          <h4>Organic Products</h4>
+          <p>We use gentle, natural products that are good for your hair and skin.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-dollar-sign"></i></div>
+          <h4>Fair Pricing</h4>
+          <p>Quality services at prices that won't break the bank. No hidden fees.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-clock"></i></div>
+          <h4>Easy Booking</h4>
+          <p>Book online or give us a call — we'll find a time that works for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Work</p>
+        <h2>Gallery</h2>
+        <p class="section-desc">A look at what we do best</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80" alt="Hair coloring" />
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=80" alt="Nail art" />
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=80" alt="Makeup" />
+        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=500&q=80" alt="Facial treatment" />
+        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80" alt="Hair styling" />
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Salon interior" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Reviews</p>
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've been coming to Bloom for two years and I always leave happy. The stylists really listen to what you want. Great prices too!"</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Emma" />
+            <div>
+              <strong>Emma R.</strong>
+              <span>Regular Client</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best facial I've ever had. The team is so friendly and welcoming. The salon is clean and relaxing. I highly recommend!"</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=80" alt="Priya" />
+            <div>
+              <strong>Priya S.</strong>
+              <span>New Client</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"They did my wedding hair and makeup and it was absolutely perfect. So professional. I felt beautiful all day. Thank you Bloom!"</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt="Lisa" />
+            <div>
+              <strong>Lisa M.</strong>
+              <span>Bride</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / BOOKING -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+
+      <!-- Info -->
+      <div class="contact-info">
+        <p class="section-label">Get in Touch</p>
+        <h2>Book Your Appointment</h2>
+        <p>Call us, send a message, or fill in the form and we'll get back to you within a few hours.</p>
+
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Address</strong>
+            <p>45 Blossom Street, Springfield, IL 62701</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            <p><a href="tel:+12175550147">(217) 555-0147</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:hello@bloomsalon.com">hello@bloomsalon.com</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <strong>Hours</strong>
+            <p>Mon–Sat: 9:00 AM – 7:00 PM</p>
+            <p>Sunday: 10:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrap">
+        <form id="bookingForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(217) 555-0000" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option>Women's Cut & Style</option>
+              <option>Men's Haircut</option>
+              <option>Color & Highlights</option>
+              <option>Classic Facial</option>
+              <option>Swedish Massage</option>
+              <option>Classic Manicure</option>
+              <option>Gel Manicure</option>
+              <option>Classic Pedicure</option>
+              <option>Full Glam Makeup</option>
+              <option>Bridal Package</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" />
+          </div>
+          <div class="form-group">
+            <label for="message">Any extra info or requests?</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us anything we should know..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Send Booking Request</button>
+          <div id="formSuccess" class="form-success" style="display:none;">
+            <i class="fas fa-check-circle"></i> Thanks! We'll confirm your booking soon.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo">Bloom <span>Salon</span></a>
+          <p>Making you feel beautiful, one visit at a time.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Book Now</a>
+        </div>
+        <div class="footer-links">
+          <h5>Services</h5>
+          <a href="#services">Hair</a>
+          <a href="#services">Nails</a>
+          <a href="#services">Spa</a>
+          <a href="#services">Makeup</a>
+          <a href="#services">Bridal</a>
+        </div>
+        <div class="footer-links">
+          <h5>Contact</h5>
+          <p>45 Blossom Street<br>Springfield, IL 62701</p>
+          <p><a href="tel:+12175550147">(217) 555-0147</a></p>
+          <p><a href="mailto:hello@bloomsalon.com">hello@bloomsalon.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Bloom Salon & Spa. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#home" class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
