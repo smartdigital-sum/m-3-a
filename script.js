@@ -5,6 +5,18 @@
 
 // Wait for page to load
 document.addEventListener('DOMContentLoaded', function () {
+  function getCleanContactValue(raw, prefixPattern) {
+    return String(raw || '')
+      .replace(prefixPattern, '')
+      .replace(/\D/g, '');
+  }
+
+  function openWhatsAppDraft(phoneHref, lines) {
+    var phone = getCleanContactValue(phoneHref, /^tel:/i);
+    if (!phone) return;
+    var message = encodeURIComponent(lines.filter(Boolean).join('\n'));
+    window.open('https://wa.me/' + phone + '?text=' + message, '_blank', 'noopener');
+  }
 
   // ── Mobile Nav Toggle ──
   var navToggle = document.getElementById('navToggle');
@@ -67,32 +79,100 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   if (form) {
+    var fields = {
+      name: {
+        input: document.getElementById('name'),
+        error: document.getElementById('nameError'),
+        message: 'Please enter your name.'
+      },
+      email: {
+        input: document.getElementById('email'),
+        error: document.getElementById('emailError'),
+        message: 'Please enter a valid email address.'
+      },
+      service: {
+        input: document.getElementById('service'),
+        error: document.getElementById('serviceError'),
+        message: 'Please select a service.'
+      }
+    };
+
+    function clearFieldError(field) {
+      if (!field || !field.input || !field.error) return;
+      field.input.parentElement.classList.remove('invalid');
+      field.error.textContent = '';
+    }
+
+    function showFieldError(field, message) {
+      if (!field || !field.input || !field.error) return;
+      field.input.parentElement.classList.add('invalid');
+      field.error.textContent = message;
+    }
+
+    Object.keys(fields).forEach(function (key) {
+      var field = fields[key];
+      if (!field.input) return;
+      field.input.addEventListener('input', function () {
+        clearFieldError(field);
+      });
+      field.input.addEventListener('change', function () {
+        clearFieldError(field);
+      });
+    });
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
-      // Simple validation
-      var name    = document.getElementById('name').value.trim();
-      var email   = document.getElementById('email').value.trim();
-      var service = document.getElementById('service').value;
+      var name = fields.name.input.value.trim();
+      var email = fields.email.input.value.trim();
+      var service = fields.service.input.value;
+      var phone = document.getElementById('phone').value.trim();
+      var date = document.getElementById('date').value;
+      var notes = document.getElementById('message').value.trim();
+      var isValid = true;
+
+      Object.keys(fields).forEach(function (key) {
+        clearFieldError(fields[key]);
+      });
 
       if (!name) {
-        alert('Please enter your name.');
-        return;
+        showFieldError(fields.name, fields.name.message);
+        isValid = false;
       }
 
       if (!email || !email.includes('@')) {
-        alert('Please enter a valid email address.');
-        return;
+        showFieldError(fields.email, fields.email.message);
+        isValid = false;
       }
 
       if (!service) {
-        alert('Please select a service.');
+        showFieldError(fields.service, fields.service.message);
+        isValid = false;
+      }
+
+      if (!isValid) {
         return;
       }
+
+      openWhatsAppDraft(
+        document.querySelector('.info-item a[href^="tel:"]')?.getAttribute('href'),
+        [
+          'Hello Bloom Salon,',
+          '',
+          'I would like to request an appointment.',
+          'Name: ' + name,
+          'Email: ' + email,
+          phone ? 'Phone: ' + phone : '',
+          'Service: ' + service,
+          date ? 'Preferred Date: ' + date : '',
+          notes ? 'Notes: ' + notes : ''
+        ]
+      );
 
       // Show success message
       form.reset();
       if (successMsg) {
+        successMsg.innerHTML = '<i class="fas fa-check-circle"></i> WhatsApp draft opened! Send the message to confirm your booking request.';
         successMsg.style.display = 'flex';
         // Hide after 5 seconds
         setTimeout(function () {

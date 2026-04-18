@@ -9,6 +9,32 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Bloom Salon & Spa",
+    "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main Street",
+      "addressLocality": "Guwahati",
+      "addressRegion": "Assam",
+      "postalCode": "781001",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91-9876543210",
+    "email": "hello@bloomsalon.com",
+    "url": "https://bloomsalon.com",
+    "priceRange": "$",
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "17:00"}
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -48,7 +74,7 @@
   <section id="about" class="about">
     <div class="container about-grid">
       <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="Inside Bloom Salon" />
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="Inside Bloom Salon" loading="lazy" decoding="async" />
       </div>
       <div class="about-text">
         <p class="section-label">About Us</p>
@@ -176,12 +202,12 @@
         <p class="section-desc">A look at what we do best</p>
       </div>
       <div class="gallery-grid">
-        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80" alt="Hair coloring" />
-        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=80" alt="Nail art" />
-        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=80" alt="Makeup" />
-        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=500&q=80" alt="Facial treatment" />
-        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80" alt="Hair styling" />
-        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Salon interior" />
+        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80" alt="Hair coloring" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=80" alt="Nail art" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=80" alt="Makeup" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=500&q=80" alt="Facial treatment" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80" alt="Hair styling" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Salon interior" loading="lazy" decoding="async" />
       </div>
     </div>
   </section>
@@ -198,7 +224,7 @@
           <div class="stars">★★★★★</div>
           <p>"I've been coming to Bloom for two years and I always leave happy. The stylists really listen to what you want. Great prices too!"</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Emma" />
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Emma" loading="lazy" decoding="async" />
             <div>
               <strong>Emma R.</strong>
               <span>Regular Client</span>
@@ -209,7 +235,7 @@
           <div class="stars">★★★★★</div>
           <p>"Best facial I've ever had. The team is so friendly and welcoming. The salon is clean and relaxing. I highly recommend!"</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=80" alt="Priya" />
+            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=80" alt="Priya" loading="lazy" decoding="async" />
             <div>
               <strong>Priya S.</strong>
               <span>New Client</span>
@@ -220,13 +246,38 @@
           <div class="stars">★★★★★</div>
           <p>"They did my wedding hair and makeup and it was absolutely perfect. So professional. I felt beautiful all day. Thank you Bloom!"</p>
           <div class="testi-author">
-            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt="Lisa" />
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt="Lisa" loading="lazy" decoding="async" />
             <div>
               <strong>Lisa M.</strong>
               <span>Bride</span>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">FAQ</p>
+        <h2>Helpful Questions Before You Book</h2>
+        <p class="section-desc">A few answers that make first-time appointments feel easier.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How far in advance should I book?</summary>
+          <p>For cuts, facials, and regular maintenance, 2 to 4 days is usually enough. Bridal, color, and weekend slots are best booked at least 1 to 2 weeks early.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you accept walk-ins?</summary>
+          <p>We do when the schedule allows, but appointments get priority. Booking ahead is the easiest way to get your preferred time and stylist.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What should I include in my booking request?</summary>
+          <p>Tell us the service you want, your preferred date, and any important notes like hair length, skin sensitivity, bridal timing, or special event details.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -278,10 +329,12 @@
           <div class="form-group">
             <label for="name">Your Name *</label>
             <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+            <span class="form-error" id="nameError" aria-live="polite"></span>
           </div>
           <div class="form-group">
             <label for="email">Email Address *</label>
             <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            <span class="form-error" id="emailError" aria-live="polite"></span>
           </div>
           <div class="form-group">
             <label for="phone">Phone Number</label>
@@ -303,6 +356,7 @@
               <option>Bridal Package</option>
               <option>Other</option>
             </select>
+            <span class="form-error" id="serviceError" aria-live="polite"></span>
           </div>
           <div class="form-group">
             <label for="date">Preferred Date</label>
@@ -313,7 +367,7 @@
             <textarea id="message" name="message" rows="4" placeholder="Tell us anything we should know..."></textarea>
           </div>
           <button type="submit" class="btn-primary btn-full">Send Booking Request</button>
-          <div id="formSuccess" class="form-success" style="display:none;">
+          <div id="formSuccess" class="form-success" style="display:none;" aria-live="polite">
             <i class="fas fa-check-circle"></i> Thanks! We'll confirm your booking soon.
           </div>
         </form>
